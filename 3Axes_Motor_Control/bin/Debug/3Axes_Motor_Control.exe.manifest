@@ -1,0 +1,296 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="3Axes_Motor_Control.exe" version="1.0.0.1" publicKeyToken="0000000000000000" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="3Axes_Motor_Control" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="3Axes_Motor_Control.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="3Axes_Motor_Control.exe" size="1092016">
+      <assemblyIdentity name="3Axes_Motor_Control" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>PsHSJjnekwY1zcm25v6mUhgcKNztmKpJFFzlOwB3cDc=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="AxInterop.DATABUILDERAXLibLB.dll" size="24576">
+      <assemblyIdentity name="AxInterop.DATABUILDERAXLibLB" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>CEMdzevG/dDZyR+3a++EXhcp0ZAW3mONximVu1y0jI0=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Interop.DATABUILDERAXLibLB.dll" size="117248">
+      <assemblyIdentity name="Interop.DATABUILDERAXLibLB" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>dOhEGa4KiS8C1ZEPw6bU1hhPzYykCWYwTDXyv0bUhEA=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="3Axes_Motor_Control.exe.config" size="5820">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>WNW9rez8Z3howN72d5Gx+M8UhEXFn8b5VAVPLP6x35w=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\Device.jpg" size="586281">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>rk4xABc0Ak/hEN8dY1JMZ+JMmmts6IeSZnrnCBWSQ+4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\icon-135-deg.png" size="216">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>T1cw5gRW0uEq1fhmNgsEUT0BvJro7RBl2tbUsf+NvMQ=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\icon-215-deg.png" size="235">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>pz3qM9Rl/gieYfBri/bEdBwGUYuARFFZw71aEMqGP0s=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\icon-315-deg.png" size="219">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>20lb2TlsjAPYEnl/WxVLZSvDPO2gXloNb67ClLyNh8o=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\icon-45-deg.png" size="229">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>iTsAszKWYlZg5JCUS2m7gVUxy2PMZ/LVXA4bTFff44g=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\icon-down.png" size="232">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>oCqnZ/dfz87za/K1dKw2if8Ac4qEH3nXP9Js1LwPAXA=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\icon-home.png" size="416">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>B0f1l37RVK1LvfJvNPGodV1UlzFkj/PnIMYvD0x+mfk=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\icon-left.png" size="198">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>IrCbF03Mi9uvk7XMSZ2CUae9HBFBA/s77FnmzcqhyXM=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\icon-right.png" size="196">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>5br1r5AYq9GMYI311rdiZ2ZyLLaBg8B4GRnccZA+3Gs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\icon-triangle-left.png" size="290">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>DXrX0XPOOg52uRdYvifNvWqqghY8NmSVKevYAS+m4ko=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\icon-triangle-right.png" size="275">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>u8wcP6uzrOgnR/7yspbrmAgQdI4EQkp+q0S9cwfyO8Y=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\icon-up.png" size="234">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Bohskr2+9NmLqJOg2F9qw/Bk/JHuVQEOLqAl8VBaBLE=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\Icon-Z-down.png" size="582">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>P/VPe5iRzafvRcrG8KcBPoe3jZtms4kNN9KqeUTBaR0=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\icon-Zmove.png" size="827">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>HJMrliNTplF6m76xtMsWHvN8Onhm9dVkrtCBbMPsPb8=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\icon-Zmove-40.png" size="1481">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>IWbr2fEPTMuF2S9J6Moc1sq2BVbgH2cOqxLgM2do0jk=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\Icon-Z-up.png" size="578">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>hFsKWqtPqk1iYttazQjuXb54Jy0SX2FST5M9ere2aWs=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\logo_01_Hts_icon.ico" size="82098">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>Kn9M9wVNaxITN6oSbbBCJkonN9mP+Rb/RsTM5bEHQ8s=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\logo_svg.png" size="15139">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>fY1Fsw47U8vlOOK2JjX7eNssFoVXzf1Vb7u2UHzPOu4=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\logo-01.png" size="2042">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>0f2uJxw4AVJkonoFfbbl5nbH8J1dvr64EkPByONpG+g=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\logo-DSM.png" size="9543">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>60z4jq0DA/2W7oVQFlIE+NIuoPfOmF1gzSBDImZfsjY=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Accents\Logo-white.png" size="72282">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>wiDZjF7QTuSnq9vIm4UpQwlTOkD9NPViV08ArHn+cbo=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\icon-lock.png" size="430">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>5I9OP943aBgth6qNTKoLf1MOWzMMvDIFpZ3X8nhBwoc=</dsig:DigestValue>
+    </hash>
+  </file>
+  <file name="Resources\icon-maxscreen.png" size="156">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>tHwY80/nxaX/29As1zjTTOiSVNuF1ysapWJ2cwZzB8g=</dsig:DigestValue>
+    </hash>
+  </file>
+</asmv1:assembly>

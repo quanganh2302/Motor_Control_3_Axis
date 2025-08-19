@@ -1,0 +1,42 @@
+X CW: 100
+X CCW: 101
+Y CW: 300
+Y CCW: 301
+Z CW: 200
+Z CCW: 201
+Origin: 400
+Stop: 411
+Bit Play Point to point: 110
+Bit clear error: 4012
+Bit Auto run: 401
+Bit Stop Auto run: 402
+Bit Go Base Scan: 212
+Bit Disable Soft Limit: 010
+Bit unlock interlock: 1004
+Bit point 1: 8010
+Bit point 2: 8020
+Bit point 3: 
+Bit point 4: 
+Bit point 5: 8040
+Bit point 6: 8050
+Fan 1: 501
+Fan 2: 502
+Limit X+: 1000
+Limit X-: 1001
+Limit Y+: 1005
+Limit Y-: 1004
+Limit Z+: 1002
+Limit Z-: 1003
+InterLock: 1004
+Bit sencor 8: 1111
+Encoder resolution X: 2.5
+Encoder resolution Y: 2.5
+Working distance of X axis: 200
+Working distance of Y axis: 200
+Min speed X-Y: 1
+Max speed X-Y: 50
+Encoder resolution Z: 10
+Working distance of Z: 160
+Number of X Axis: 1
+Number of Y Axis: 3
+Number of Z Axis: 2

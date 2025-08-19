@@ -1,0 +1,76 @@
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.exe.config
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.exe
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.pdb
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.AssemblyReference.cache
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.Axes_motor_control.resources
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.Properties.Resources.resources
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.GenerateResource.cache
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.CoreCompileInputs.cache
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.exe
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.pdb
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\bin\Debug\Interop.DATABUILDERAXLibLB.dll
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\bin\Debug\AxInterop.DATABUILDERAXLibLB.dll
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\Interop.DATABUILDERAXLibLB.dll
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\AxInterop.DATABUILDERAXLibLB.dll
+E:\Dynamic\1. Work_Space\On_Going\9. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.ResolveComReference.cache
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.exe.config
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.exe
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.pdb
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\bin\Debug\Interop.DATABUILDERAXLibLB.dll
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\bin\Debug\AxInterop.DATABUILDERAXLibLB.dll
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\Interop.DATABUILDERAXLibLB.dll
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\AxInterop.DATABUILDERAXLibLB.dll
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.ResolveComReference.cache
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.Axes_motor_control.resources
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.Properties.Resources.resources
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.GenerateResource.cache
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.CoreCompileInputs.cache
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.exe
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.pdb
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.DSM_CustomUI.DSM_TextBox.resources
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.MapPage.resources
+D:\Dynamic\1. Work\2. 3axes_Motor_Control\3Axes_Motor_Control\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.LoginPage.resources
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.exe.config
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.exe
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.pdb
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\Interop.DATABUILDERAXLibLB.dll
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\AxInterop.DATABUILDERAXLibLB.dll
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\Interop.DATABUILDERAXLibLB.dll
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\AxInterop.DATABUILDERAXLibLB.dll
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.ResolveComReference.cache
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.DSM_CustomUI.DSM_TextBox.resources
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.Axes_motor_control.resources
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.LoginPage.resources
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.MapPage.resources
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.Properties.Resources.resources
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.GenerateResource.cache
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.CoreCompileInputs.cache
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.exe
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.pdb
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.exe.manifest
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.application
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.exe.manifest
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.application
+D:\Dynamic\1. Work\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.AssemblyReference.cache
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.exe.config
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.exe.manifest
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.application
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.exe
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\3Axes_Motor_Control.pdb
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\Interop.DATABUILDERAXLibLB.dll
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\bin\Debug\AxInterop.DATABUILDERAXLibLB.dll
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.AssemblyReference.cache
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\Interop.DATABUILDERAXLibLB.dll
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\AxInterop.DATABUILDERAXLibLB.dll
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.ResolveComReference.cache
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.DSM_CustomUI.DSM_TextBox.resources
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.Axes_motor_control.resources
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.LoginPage.resources
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.MapPage.resources
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\_3Axes_Motor_Control.Properties.Resources.resources
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.GenerateResource.cache
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.csproj.CoreCompileInputs.cache
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.exe.manifest
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.application
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.exe
+D:\Dynamic\1. Work\1. Frame\2. 3_Axes\1. Windown App\3Axes_Motor_Control\obj\Debug\3Axes_Motor_Control.pdb

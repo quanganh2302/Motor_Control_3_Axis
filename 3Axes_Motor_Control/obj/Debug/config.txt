@@ -1,0 +1,28 @@
+1100: ER.SY Return ORG Stop
+1000: ER.SY PB1 Emergency Stop
+1001: ER.SY PB2 Emergency Stop
+1002: ER.SY PB3 Emergency Stop
+1003: ER.SY PB4.Start always ON
+1004: ER.SY PB5.Stop always ON
+1005: ER.SY PB6.Reset always ON	
+1006: ER.SY PB7.Origin always ON
+1007: ER.SY PB8. Jog Z+ Always ON
+1008: ER.SY PB8. Jog Z- Always ON
+1104: ER.SY Interlock Error
+1200: ER.Fan 1 Error
+1201: ER.Fan 2 Error
+1202: ER.Fan 3 Error
+1203: ER.Fan 4 Error
+2100: ER.Axis 1 Error
+2101: ER.Axis 1 Driver Alarm
+2102: ER.Axis 1 Error Limit CW
+2103: ER.Axis 1 Error Limit CCW
+2200: ER.Axis 2 Error
+2201: ER.Axis 2 Driver Alarm
+2202: ER.Axis 2 Error Limit CW
+2203: ER.Axis 2 Error Limit CCW
+2300: ER.Axis 3 Error
+2301: ER.Axis 3 Driver Alarm
+2302: ER.Axis 3 Error Limit CW
+2303: ER.Axis 3 Error Limit CCW
+
